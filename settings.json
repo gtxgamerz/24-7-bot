@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "SoloCloudHosting",
+    "username": "24x7",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "pureBloodSmP.aternos.me",
-    "port": 55477,
+    "ip": "BLOODSMPXX0007XX.aternos.me",
+    "port": 44364,
     "version": "1.20.1",
     "try-creative": false
   },
